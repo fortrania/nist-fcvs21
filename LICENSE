@@ -1,0 +1,62 @@
+The programs and the files of data here are the work of the National
+Institute of Standards and Technology (NIST), an agency of the United States
+Department of Commerce: its FORTRAN Compiler Validation System, version 2.1.
+They are not the work of those who keep this copy.
+
+They were taken on 2026-12-28 from the copy the Internet Archive made on
+2005-12-17 of the address NIST published them at, which the file SOURCE
+names; NIST's own address answers no longer. NIST released its test suites
+under the statement below, from its page "Software Acknowledgment and
+Redistribution", http://www.itl.nist.gov/div897/ctg/softagre.htm, as the
+Internet Archive has that page from the same day, its words unchanged and
+its lines broken anew:
+
+    The conformance test suites provided here are released by the National
+    Institute of Standards and Technology (NIST), an agency of the U.S.
+    Department of Commerce, Gaithersburg MD 20899, USA. The test suites
+    bear no warranty, either express or implied. NIST does not assume
+    legal liability nor responsibility for a User's use of a test suite or
+    the results of such use.
+
+    Please note that within the United States, copyright protection, under
+    Section 105 of the United States Code, Title 17, is not available for
+    any work of the United States Government and/or for any works created
+    by United States Government employees. User acknowledges that these
+    test suites contain work which was created by NIST employees and is
+    therefore in the public domain and not subject to copyright. The User
+    may use, distribute, or incorporate these test suites provided the
+    User acknowledges this via an explicit acknowledgment of NIST-related
+    contributions to the User's work. User also agrees to acknowledge, via
+    an explicit acknowledgment, that any modifications or alterations have
+    been made to these test suites before redistribution.
+
+No modification or alteration has been made to the test suite here: every
+file of it is as the archive has it, byte for byte.
+
+What was added to it here, which README.md names, is no part of NIST's work.
+As far as those who added it are concerned, the following applies to it:
+
+This is free and unencumbered software released into the public domain.
+
+Anyone is free to copy, modify, publish, use, compile, sell, or
+distribute this software, either in source code form or as a compiled
+binary, for any purpose, commercial or non-commercial, and by any
+means.
+
+In jurisdictions that recognize copyright laws, the author or authors
+of this software dedicate any and all copyright interest in the
+software to the public domain. We make this dedication for the benefit
+of the public at large and to the detriment of our heirs and
+successors. We intend this dedication to be an overt act of
+relinquishment in perpetuity of all present and future rights to this
+software under copyright law.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+IN NO EVENT SHALL THE AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES OR
+OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
+ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
+OTHER DEALINGS IN THE SOFTWARE.
+
+For more information, please refer to <https://unlicense.org>
